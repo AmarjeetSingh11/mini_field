@@ -1,6 +1,6 @@
 # mini_field
 
-A new Flutter project.
+A Flutter Smart Field Ops mini app.
 
 ## Getting Started
 
